@@ -39,17 +39,7 @@ CREATE TABLE IF NOT EXISTS depot_zone_distance (
     zone_id     INT NOT NULL,
     distance_km DECIMAL(8,2) NOT NULL,
 
-    CREATE TABLE IF NOT EXISTS depot_zone_distance (
-    id          INT AUTO_INCREMENT PRIMARY KEY,
-    depot_id    INT NOT NULL,
-    zone_id     INT NOT NULL,
-    distance_km DECIMAL(8,2) NOT NULL,
-
     UNIQUE (depot_id, zone_id),
-
-    FOREIGN KEY (depot_id) REFERENCES depot(id),
-    FOREIGN KEY (zone_id) REFERENCES delivery_zone(id)
-);
 
     FOREIGN KEY (depot_id) REFERENCES depot(id),
     FOREIGN KEY (zone_id) REFERENCES delivery_zone(id)
