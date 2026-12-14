@@ -1,14 +1,10 @@
 <?php
 
 try {
-    $pdo = new PDO(
-        'mysql:host=127.0.0.1;port=3306;dbname=livraison_moto;charset=utf8mb4',
-        'root',
-        ''
-    );
+    $pdo = require __DIR__ . '/../app/config/database.php';
 
-    echo "MySQL connection successful!";
+    echo "Flight database configuration works!";
 
-} catch (PDOException $e) {
-    echo "Connection failed: " . $e->getMessage();
+} catch (Throwable $e) {
+    echo "Error: " . $e->getMessage();
 }
