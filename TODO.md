@@ -29,7 +29,7 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
+| 0. Préparation | 5/ 6 |
 | 1. Conception de la base | / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
@@ -47,7 +47,7 @@
 |---|---|---|---|---|
 | [x] | Dépôt Git créé et partagé avec l'enseignant | ETU004895 | Fait |  |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | ETU004895 | Fait | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | ETU004895 | Fait | |
 | [ ] | Connexion à la base configurée et testée | ETU004704 | En cours | |
 | [x] | Répartition des tâches entre les deux membres du binôme | ETU004895 | Fait | |
 | [x] | Lecture complète du sujet et liste des questions au besoin | ETU004895/ETU004704 | Fait | |
